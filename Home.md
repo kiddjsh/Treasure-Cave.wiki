@@ -1,4 +1,5 @@
 ## Welcome to the Treasure-Cave wiki!
+[[images/Player Finds Monster.PNG]]
 
 ## Game Description
 
