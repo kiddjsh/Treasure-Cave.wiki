@@ -1,4 +1,4 @@
-Welcome to the Treasure-Cave wiki!
+## Welcome to the Treasure-Cave wiki!
 
 ## Game Description
 
