@@ -1,5 +1,5 @@
 ## Welcome to the Treasure-Cave wiki!
-[[images/Player Finds Monster.PNG]]
+![Player Finds Monster](https://raw.githubusercontent.com/kiddjsh/Treasure-Cave/main/images/Player%20Finds%20Monster.PNG)
 
 ## Game Description
 
