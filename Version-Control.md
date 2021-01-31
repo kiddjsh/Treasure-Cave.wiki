@@ -10,3 +10,7 @@ Version      | Date          | Author        | Change Description |
 1.6          | AUG/13        | Joshua Kidder | Change combat results, change the win condition, add color text, 
 1.7          | AUG/20        | Joshua Kidder | Add new threat thief and object eye, add ability for thief to interact with player and monster, add ability for thief to find treasure
 1.8          | AUG/22        | Joshua Kidder | Bug fixes, Document updates
+
+<div align = "left">
+Treasure Cave Game Design Document | 1  
+</div>
