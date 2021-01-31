@@ -1,5 +1,5 @@
 # Version Control
-
+                                             
 Version      | Date          | Author        | Change Description |
 ------------ | ------------- | ------------- | ------------------ |
 1.1          | JUL/09        | Joshua Kidder | Add variables      |          
@@ -11,6 +11,6 @@ Version      | Date          | Author        | Change Description |
 1.7          | AUG/20        | Joshua Kidder | Add new threat thief and object eye, add ability for thief to interact with player and monster, add ability for thief to find treasure
 1.8          | AUG/22        | Joshua Kidder | Bug fixes, Document updates
 
-<div align = "left">
-Treasure Cave Game Design Document | 1  
-</div>
+<p align = "right">
+Treasure Cave Game Design Document | 3
+</p>
