@@ -3,5 +3,5 @@
 
 
 <p align = "right">
-Treasure Cave Game Design Document | 1
+Treasure Cave Game Design Document | 2
 </p>
